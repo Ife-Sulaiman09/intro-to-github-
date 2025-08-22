@@ -1,2 +1,4 @@
-# intro-to-github-
-My first GitHub repository for PLTW Computer Science
+# My First GitHub Repository
+**Name**: [Ife Sulaiman]
+**Class**: PLTW Computer Science
+**Date**: [August 22nd 2025]
